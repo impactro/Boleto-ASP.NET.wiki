@@ -8,7 +8,7 @@ Recomendo ler a [Cartilha Oficial](https://cmsportal.febraban.org.br/Arquivos/do
 
 Não deixe para última hora, acesse a área de documentação e leia os PDF originais fornecidos pelos bancos e outras documentações](https://github.com/impactro/Boleto-Test/tree/master/DOC)
 
-Apesar de haver vários exemplos de acordo com o tipo de projeto, todas informações complementares em forma de Wiki, centralizei no meu [projeto de testes](https://github.com/impactro/Boleto-Test). acesse usando um dos links abaixo para conhecer os bancos suportados e a continuidade do projeto:
+Apesar de haver vários exemplos de acordo com o tipo de projeto, todas informações complementares em forma de Wiki, centralizei no meu [projeto de testes](https://github.com/impactro/Boleto-Test). Use um dos links abaixo para conhecer os bancos suportados e sobre a continuidade do projeto:
 
 * [Bancos Suportados](https://github.com/impactro/Boleto-Test/wiki/Bancos-Suportados)
 * [História e Continuidade](https://github.com/impactro/Boleto-Test/wiki/Continuidade)
